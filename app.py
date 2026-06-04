@@ -73,16 +73,19 @@ h1, h2, h3, h4 {
 # risk_scores["RiskTier"] = risk_scores["DefaultProbability"].apply(assign_risk_tier)
 
 DATASETS = {
-    "2 Level CatBoost + OOF": "cb_meta_oof_lab2.csv",
-    "CatBoost + OOF": "cb_oof_lab2.csv",
-    "LightGBM + Focal Loss + OOF": "lgbm_fl_oof_lab2.csv",
-    "2 Level LightGBM + OOF": "lgbm_meta_oof_lab2.csv",
-    "LightGBM Baseline": "lgbm_oof_lab2.csv",
-    "XGBoost + Focal Loss + OOF": "xgb_fl_oof_lab2.csv",
-    "XGBoost Baseline": "xgb_oof_lab2.csv",
-    "Random Forest Baseline": "rf_oof_lab2.csv",
-    "Logistic Regression Baseline": "lr_oof_lab2.csv",
-
+    "LightGBM + Focal Loss + WoE": "fl_woe_lgb_lab1.csv",
+    "LightGBM + Focal Loss": "fl_lgb_lab1.csv",
+    "LightGBM + WoE": "woe_lgb_lab1.csv",
+    "LightGBM Baseline": "lgb_lab1.csv",
+    "XGBoost + Focal Loss + WoE": "fl_woe_xgb_lab1.csv",
+    "XGBoost + Focal Loss": "fl_xgb_lab1.csv",
+    "XGBoost + WoE": "woe_xgb_lab1.csv",
+    "XGBoost Baseline": "xgb_lab1.csv",
+    "Random Forest + WoE": "woe_rf_lab1.csv",
+    "Random Forest Baseline": "rf_lab1.csv",
+    "Logistic Regression + WoE": "woe_lr_lab1.csv",
+    "Logistic Regression Baseline": "lr_lab1.csv",
+    
     # "Risk Backup": "risk_scores_backup.csv"
 }
 
